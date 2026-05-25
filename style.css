@@ -1,0 +1,114 @@
+:root{
+    --primary-color: #FCDEC0;
+    --secondary-color: #7D5A50;
+    --triary-color:#B4846C;
+    --triary-color2: #E5B299;
+}
+
+@font-face {
+    font-family: aeonik;
+    font-weight: 200;
+    src: url(./AeonikTRIAL-Light.otf);
+}
+@font-face {
+    font-family: aeonik;
+    font-weight: 500;
+    src: url(./AeonikTRIAL-Regular.otf);
+}
+@font-face{
+    font-family: aeonik;
+    font-weight: 700;
+    src: url(./AeonikTRIAL-Bold.otf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: var(--secondary-color);
+}
+
+nav{
+    position: fixed;
+    height: 60px;
+    width: 100%;
+    background-color: var(--primary-color);
+}
+
+section.allElems{
+    height: 100%;
+    width: 100%;
+    padding: 40px;
+    padding-top: 80px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 40px;
+    position: absolute;
+}
+
+.elem{
+    height: 400px;
+    width: 330px;
+    font-size: 25px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all ease 0.2s;
+    position: relative;
+    cursor: pointer;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.elem img{
+    height:100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.elem h2{
+    position: absolute;
+    bottom: 5%;
+    left: 5%;
+    color: var(--triary-color2);
+    font-weight: 300;
+}
+
+.elem:active{
+    transform: scale(0.95);
+}
+
+.fullElem{
+    height: 100%;
+    width: 100%;
+    background-color: var(--secondary-color );
+    padding: 40px;
+    font-size: 20px;
+    position: absolute;
+    display: none;
+}
+
+.back{
+    position: absolute;
+    right: 1%;
+    top: 1%;
+    background-color: var(--secondary-color);
+    padding: 2px 8px;
+    font-size: 40px;
+    font-weight: 500;
+    border-radius: 10px;
+    border: none;
+    transition: all ease 0.3s;
+    cursor: pointer;
+}
+.back:active{
+    transform: scale(0.85);
+}
+
+.back:hover{
+    background-color: rgb(179, 144, 144,0.9);
+}
